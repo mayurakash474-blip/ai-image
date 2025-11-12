@@ -1,0 +1,5 @@
+{
+  "name": "Mayur Image Generator",
+  "description": "An AI-powered image generator using Google's Imagen 4.0 model to create high-quality images from text prompts.",
+  "requestFramePermissions": []
+}
